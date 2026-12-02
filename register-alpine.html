@@ -1285,6 +1285,14 @@
               "</strong>, one for each teen. Total: <strong>" +
               money(n) +
               "</strong>.";
+        if (promoCode) {
+          // The site doesn't know what a code is worth, so say plainly
+          // that the price above is before it, and where it comes off.
+          document.getElementById("qtyCallout").innerHTML +=
+            " That's before your discount. Code <strong>" +
+            promoCode +
+            "</strong> comes off on the payment page, and you'll see the lower total there before you pay.";
+        }
         if (!HAS_STRIPE) {
           document.getElementById("qtyCallout").innerHTML =
             "You're registered. We'll email <strong>" +
