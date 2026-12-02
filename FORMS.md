@@ -83,6 +83,16 @@ Still to confirm before it is final (also listed in a comment at the top of `pri
 
 Discount codes are made in Stripe, not on the website. Adding or changing a code never needs a website change.
 
+### Alpine codes (Dec 12 cohort)
+
+| Code    | What the parent pays           | Works on                                   | Expires                        |
+| ------- | ------------------------------ | ------------------------------------------ | ------------------------------ |
+| `NJ100` | $200 instead of $300 (1 teen)  | Alpine Payment Link (`prod_VgLoOQwJjzc8I1`) | Dec 12, 2026, 11:59 PM Eastern |
+
+The code takes $100 off **once per checkout**, not per teen. A family paying for two teens (quantity 2) pays $500, not $400. That was agreed on Dec 1, 2026. If a future code should take money off every ticket, make a second Payment Link at the lower price instead; a percentage coupon can't make $300 into exactly $200.
+
+In Stripe the coupon is `TaBALWad` ("Alpine $200 ticket (NJ100)", no redemption limit) and the promotion code is `promo_1Ui1HVAxbpVvU8j6zGKT1FL4`. Share link: `https://yxo.world/register-alpine.html?code=NJ100`.
+
 ### Miami codes (Nov 7 cohort, now expired)
 
 | Code       | What the parent pays | Works on            | Expires                       |
@@ -93,6 +103,8 @@ Discount codes are made in Stripe, not on the website. Adding or changing a code
 Stripe coupons are "dollars off", so these are really a $225 coupon and a $100 coupon, each limited to the 1-student product. On the 2-student link Stripe rejects them ("doesn't apply to items in your order"). Because of that, a parent who opens the site with a code sees only the 1-student option, plus a note to fill the form in and pay once per teen. A family with two teens using a code therefore does two separate $75 (or $200) checkouts.
 
 If a future code should work on both packages, set `CODES_ONE_STUDENT_ONLY` to `false` at the top of the script in `register-miami.html`, and the seat picker comes back.
+
+A third code, `MIAMICOMP` (100% off), was deactivated and its coupon deleted on Dec 1, 2026.
 
 In Stripe the live coupons are `aJfPKtwv` ("Miami $75 ticket (1 student)") and `G8gR61vE` ("Miami $200 ticket (1 student)"). Two older coupons, `x3qZrZry` and `vxhIDAVk`, are archived with no codes attached and can be deleted under **Product catalog**, then **Coupons**. "Allow promotion codes" is already switched on for both Miami payment links.
 
