@@ -1,0 +1,165 @@
+<!doctype html>
+<!-- The link-preview image (1200 × 630). To render it to a JPEG:
+       cd film
+       node og-render.mjs "<full path to this file>" "<full path to the new .jpg>"
+     Give each new image a new filename, then point og:image and
+     twitter:image at it on every page. Chat apps keep the old picture
+     for a filename they have already fetched. -->
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      :root {
+        --ink: #0c1140;
+        --paper: #f6f2ea;
+        --teal: #14b8a9;
+        --mint: #33e9a6;
+        --lime: #bdf542;
+        --yellow: #ffe84a;
+      }
+      body {
+        width: 1200px;
+        height: 630px;
+        overflow: hidden;
+        position: relative;
+        font-family: "Inter", system-ui, sans-serif;
+        color: var(--paper);
+        background-color: var(--ink);
+        background-image:
+          radial-gradient(
+            ellipse 30% 42% at 100% 0%,
+            rgba(255, 79, 160, 0.34),
+            transparent 70%
+          ),
+          radial-gradient(
+            ellipse 34% 46% at 0% 100%,
+            rgba(14, 143, 134, 0.6),
+            transparent 72%
+          );
+        -webkit-font-smoothing: antialiased;
+      }
+
+      /* The × in the bottom-left corner, cropped by the edge. */
+      .bar {
+        position: absolute;
+        left: -140px;
+        top: 520px;
+        width: 370px;
+        height: 92px;
+        border-radius: 6px;
+      }
+      .bar.back {
+        background: linear-gradient(90deg, var(--teal), var(--mint));
+        transform: rotate(45deg);
+      }
+      .bar.rise {
+        background: linear-gradient(90deg, var(--mint), var(--lime) 45%, var(--yellow));
+        transform: rotate(-45deg);
+      }
+
+      .content {
+        position: absolute;
+        left: 312px;
+        right: 72px;
+        top: 50px;
+        bottom: 58px;
+        display: flex;
+        flex-direction: column;
+      }
+      .wordmark {
+        display: block;
+        height: 50px;
+        width: auto;
+        align-self: flex-start;
+        margin-left: -2px;
+      }
+      .kicker {
+        margin-top: 32px;
+        font-size: 19px;
+        font-weight: 800;
+        letter-spacing: 0.2em;
+        text-transform: uppercase;
+        color: var(--mint);
+      }
+      h1 {
+        margin-top: 22px;
+        font-size: 94px;
+        font-weight: 900;
+        line-height: 0.95;
+        letter-spacing: -0.05em;
+      }
+      .accent {
+        background: linear-gradient(90deg, var(--mint), var(--lime) 55%, var(--yellow));
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+        /* Room for the descender of the "g" inside the clipped gradient. */
+        padding-bottom: 0.12em;
+      }
+      .foot {
+        margin-top: auto;
+        padding-top: 26px;
+        border-top: 1.5px solid rgba(246, 242, 234, 0.3);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 24px;
+      }
+      .foot-1 {
+        font-size: 28px;
+        font-weight: 800;
+        letter-spacing: -0.02em;
+      }
+      .foot-2 {
+        margin-top: 8px;
+        font-size: 20px;
+        font-weight: 500;
+        opacity: 0.74;
+      }
+      .pill {
+        background: var(--mint);
+        color: var(--ink);
+        border-radius: 6px;
+        padding: 17px 20px;
+        font-size: 21px;
+        font-weight: 800;
+        white-space: nowrap;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="bar back"></div>
+    <div class="bar rise"></div>
+    <div class="content">
+      <img
+        class="wordmark"
+        src="../brand/yxo-logo/svg/yxo-wordmark-dark-bg.svg"
+        alt="YXO"
+      />
+      <p class="kicker">AI and entrepreneurship workshops for teens</p>
+      <h1>
+        How far outside<br />the box do you<br /><span class="accent"
+          >dare to dream?</span
+        >
+      </h1>
+      <div class="foot">
+        <div>
+          <div class="foot-1">In person · Alpine, NJ · Sat, Dec 12</div>
+          <div class="foot-2">$300 USD per student · Spots are limited</div>
+        </div>
+        <div class="pill">yxo.world →</div>
+      </div>
+    </div>
+  </body>
+</html>

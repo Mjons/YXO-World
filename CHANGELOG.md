@@ -6,7 +6,7 @@ GitHub Pages publishes every file committed to this repository, this one include
 
 ## 2026-12-08: New home page copy
 
-The home page has new copy, written to speak to teens as well as parents. The look of the site is the same: same colours, type, bands and logo. Only `index.html` changed.
+The home page has new copy, written to speak to teens as well as parents. The look of the site is the same: same colours, type, bands and logo. The page copy is all in `index.html`.
 
 ### New on the page
 
@@ -36,7 +36,16 @@ The home page has new copy, written to speak to teens as well as parents. The lo
 - Date, place and price: Sat, Dec 12, Alpine, NJ, $300 USD per student.
 - The agenda, Natasha's section and the Miami video, the parent quotes, Ben's story and the FAQ.
 - The registration and thank-you pages, the request and waitlist forms, and the footer.
-- The link preview. It still shows "Think 10× bigger.", because those words are drawn into the preview image.
+- The footer tagline, "Think 10× bigger.", on every page.
+
+### Link preview
+
+Added later the same day.
+
+- The picture that shows when someone shares a yxo.world link now carries the new headline, "How far outside the box do you dare to dream?". The new file is `og-image-dream.jpg`. The home, team, terms and privacy pages all point to it.
+- The title under the picture on the home page link reads "How far outside the box do you dare to dream? YXO workshops for teens".
+- `film/og-image.html` is the template the picture is rendered from. The steps are at the top of that file.
+- `og-image-dec12.jpg`, the old picture, stays in the repository so links shared earlier keep their preview.
 
 ## Earlier changes
 
