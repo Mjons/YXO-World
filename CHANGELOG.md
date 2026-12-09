@@ -4,6 +4,12 @@ What changed on yxo.world, newest first. Each entry says what a visitor now sees
 
 GitHub Pages publishes every file committed to this repository, this one included. Keep private notes out of it.
 
+## 2026-12-09: New bio for Natasha on the home page
+
+- The three paragraphs under "Natasha Tsakos." on the home page are replaced with her new bio. It names her work with TED, the United Nations, Google, the G20 Summit, Cirque du Soleil and the Super Bowl, describes SPACE WONDERS as the first theatrical studio for space, and says what she brings to YXO.
+- The short description of Natasha that search engines and AI tools read, in the home page's structured data and in `llms.txt`, uses the new wording.
+- Not changed: her longer profile on the team page, the video, and the four tags beside her bio.
+
 ## 2026-12-08: New home page copy
 
 The home page has new copy, written to speak to teens as well as parents. The look of the site is the same: same colours, type, bands and logo. The page copy is all in `index.html`.
