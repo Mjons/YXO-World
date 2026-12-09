@@ -6,7 +6,7 @@
     <title>AI and entrepreneurship workshop for teens · Alpine, NJ · Dec 12 | YXO</title>
     <meta
       name="description"
-      content="Hands-on workshops for teens 13 to 17 on AI, entrepreneurship and purpose, led by Singularity University alumni. Next cohort: in person in Alpine, NJ on Sat, Dec 12, 2026."
+      content="A Saturday workshop where teens 13 to 17 get a deep dive on entrepreneurship, AI and creativity, and the mindsets underneath. Next: in person in Alpine, NJ on Sat, Dec 12, 2026."
     />
     <link rel="canonical" href="https://yxo.world/" />
     <meta name="theme-color" content="#0C1140" />
@@ -646,9 +646,10 @@
       }
       .hero h1 {
         font-weight: 900;
-        font-size: clamp(64px, 10.5vw, 150px);
-        line-height: 0.9;
-        letter-spacing: -0.05em;
+        font-size: clamp(44px, 5.6vw, 84px);
+        line-height: 0.95;
+        letter-spacing: -0.045em;
+        text-wrap: balance;
         margin-bottom: 32px;
       }
       .hero .subhead {
@@ -1219,6 +1220,157 @@
         opacity: 0.82;
       }
 
+      /* ── LONG HEADLINES ── */
+      /* For a headline that is a full sentence, not a few words. */
+      .headline-long {
+        font-size: clamp(34px, 4.6vw, 64px);
+        line-height: 1;
+        letter-spacing: -0.04em;
+      }
+      .subhead + .subhead {
+        margin-top: 14px;
+      }
+
+      /* ── PERSONAS (Maya and Justin) ── */
+      .persona-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 48px 56px;
+      }
+      .persona {
+        padding-top: 30px;
+        border-top: 1.5px solid var(--ink-28);
+      }
+      .persona h3 {
+        font-size: clamp(36px, 4vw, 52px);
+        font-weight: 900;
+        line-height: 0.93;
+        letter-spacing: -0.045em;
+        margin-bottom: 20px;
+      }
+      .persona p {
+        font-size: 17px;
+        line-height: 1.5;
+        opacity: 0.88;
+        margin-bottom: 26px;
+        max-width: 520px;
+      }
+      .day-list {
+        list-style: none;
+        border-top: 1.5px solid var(--ink-28);
+      }
+      .day-list li {
+        display: grid;
+        grid-template-columns: 84px 1fr;
+        gap: 20px;
+        align-items: baseline;
+        padding: 16px 0;
+        border-bottom: 1px solid var(--ink-12);
+        font-size: 16px;
+        line-height: 1.4;
+      }
+      .day-list b {
+        font-size: 22px;
+        font-weight: 800;
+        letter-spacing: -0.02em;
+        font-variant-numeric: tabular-nums;
+      }
+
+      /* ── STEPS (How the Saturday works) ── */
+      /* Skill cards with a big number in place of the ×. */
+      .step-num {
+        font-size: 56px;
+        font-weight: 900;
+        letter-spacing: -0.05em;
+        line-height: 1;
+        margin-bottom: 14px;
+      }
+      .step-card h3 {
+        padding-left: 0;
+      }
+      .step-card h3::before {
+        content: none;
+      }
+
+      /* ── CHIPS ON LIGHT BANDS ── */
+      .chips.on-light {
+        max-width: 820px;
+        margin-bottom: 32px;
+      }
+      .chips.on-light .chip {
+        background: transparent;
+        box-shadow: inset 0 0 0 1.5px var(--ink);
+        padding: 11px 16px;
+        font-size: 16px;
+        font-weight: 700;
+      }
+      .chips.on-light .chip::before {
+        color: var(--ink);
+      }
+
+      /* ── STAMP ("Permission granted.") ── */
+      /* Tilted so it reads as a stamp, not a button. */
+      .stamp {
+        display: inline-block;
+        margin-top: 36px;
+        padding: 12px 18px 13px;
+        border-radius: 6px;
+        background: var(--ink);
+        color: var(--yellow);
+        font-size: clamp(20px, 2.2vw, 28px);
+        font-weight: 900;
+        letter-spacing: -0.03em;
+        line-height: 1;
+        transform: rotate(-2deg);
+      }
+
+      /* ── FOUNDER (Meet Lily) ── */
+      .founder-grid {
+        display: grid;
+        grid-template-columns: minmax(0, 360px) minmax(0, 1fr);
+        gap: 64px;
+        align-items: center;
+      }
+      .founder-photo {
+        display: block;
+        width: 100%;
+        height: auto;
+        aspect-ratio: 1;
+        object-fit: cover;
+        border-radius: 14px;
+        box-shadow: 0 30px 70px rgba(12, 17, 64, 0.22);
+      }
+      .founder-grid .headline {
+        margin-bottom: 22px;
+      }
+      .founder-quote {
+        font-size: clamp(26px, 3vw, 40px);
+        font-weight: 800;
+        line-height: 1.1;
+        letter-spacing: -0.03em;
+        max-width: 640px;
+        margin-bottom: 32px;
+      }
+      .founder-grid .kicker {
+        margin-bottom: 10px;
+      }
+      .founder-grid .mentor-tags {
+        margin-bottom: 22px;
+      }
+      .founder-grid .btn {
+        margin-top: 10px;
+      }
+
+      /* ── "COMING NEXT" under the price card button ── */
+      .pricing-next {
+        margin-top: 20px;
+        padding-top: 18px;
+        border-top: 1.5px dashed var(--ink-28);
+        font-size: 15px;
+        line-height: 1.5;
+        opacity: 0.82;
+      }
+
       /* ── CTA SECTION ── */
       .cta-buttons {
         display: flex;
@@ -1475,6 +1627,13 @@
           grid-template-columns: 1fr;
           gap: 8px;
         }
+        .founder-grid {
+          grid-template-columns: 1fr;
+          gap: 40px;
+        }
+        .founder-photo {
+          max-width: 320px;
+        }
         .skills-grid {
           grid-template-columns: repeat(2, 1fr);
         }
@@ -1506,12 +1665,19 @@
         .nav-logo-text {
           display: none;
         }
+        nav {
+          gap: 12px;
+        }
+        .nav-right {
+          gap: 14px;
+        }
         nav .btn {
-          padding: 11px 16px;
+          padding: 11px 14px;
           font-size: 15px;
+          white-space: nowrap;
         }
         .hero h1 {
-          font-size: clamp(60px, 18vw, 96px);
+          font-size: clamp(38px, 11.5vw, 64px);
         }
         .hero-facts {
           gap: 16px 28px;
@@ -1570,8 +1736,12 @@
         }
         .skills-grid,
         .faq-grid,
+        .persona-grid,
         .pricing-cards {
           grid-template-columns: 1fr;
+        }
+        .founder-photo {
+          max-width: 240px;
         }
         .pricing-card {
           padding: 28px 22px;
@@ -1590,6 +1760,29 @@
         }
         .bigx {
           --size: 300px !important;
+        }
+      }
+
+      /* Phones: the nav holds the logo, one link and "Save my seat →" on
+         one line, so each is set a little smaller. */
+      @media (max-width: 400px) {
+        .nav-wordmark {
+          height: 26px;
+        }
+        .nav-right {
+          gap: 12px;
+        }
+        .nav-link {
+          font-size: 13px;
+        }
+        nav .btn {
+          padding: 10px 12px;
+          font-size: 14px;
+        }
+      }
+      @media (max-width: 350px) {
+        .nav-link {
+          display: none;
         }
       }
     </style>
@@ -1670,7 +1863,7 @@
       </a>
       <div class="nav-right">
         <a class="nav-link" href="team.html">Meet the team</a>
-        <a class="btn btn-mint" href="#register">Register →</a>
+        <a class="btn btn-mint" href="#register">Save my seat →</a>
       </div>
     </nav>
 
@@ -1679,13 +1872,15 @@
       <div class="band-inner">
         <div class="hero-grid">
           <div class="hero-left">
-            <p class="kicker">AI and entrepreneurship workshops for teens</p>
-            <h1>Think 10<span class="x">×</span><br />bigger.</h1>
+            <p class="kicker">Imagine. Create.</p>
+            <h1>
+              How far outside the box do you
+              <span class="accent">dare to dream?</span>
+            </h1>
             <p class="subhead">
-              A hands-on, in-person workshop for teens ages 13 to 17. They
-              explore exponential thinking, use AI as a tool for their own
-              ideas, and start building a personal roadmap for an extraordinary
-              life.
+              A Saturday workshop where teens get a deep dive on
+              entrepreneurship, AI and creativity, and the mindsets that power
+              the success underneath. Bring a friend. Bring your own idea.
             </p>
             <div class="hero-facts">
               <div>
@@ -1702,10 +1897,8 @@
               </div>
             </div>
             <div class="chips">
-              <span class="chip">AI fluency</span>
-              <span class="chip">Entrepreneurial mindset</span>
-              <span class="chip">A personal roadmap</span>
-              <span class="chip">Certificate of completion</span>
+              <span class="chip">Ages 13 to 17</span>
+              <span class="chip">One full Saturday</span>
             </div>
           </div>
 
@@ -1767,124 +1960,139 @@
               Led by Singularity University alumni · Small group experience
             </div>
           </div>
-          <a class="btn btn-mint btn-lg" href="#register">Save your spot →</a>
+          <a class="btn btn-mint btn-lg" href="#register">Save my seat →</a>
         </div>
       </div>
     </header>
 
-    <!-- MENTOR -->
-    <section class="band bg-sun" id="mentor">
-      <span
-        class="bigx coral br"
-        style="--size: 620px"
-        aria-hidden="true"
-      ></span>
+    <!-- PERSONAS: Maya and Justin are invented examples, not real
+         attendees. Keep them apart from the real parent quotes. -->
+    <section class="band bg-sun" id="meet">
       <div class="band-inner">
         <div class="section-head">
-          <div class="kicker">Meet your workshop mentor</div>
-          <h2 class="headline">
-            Led by someone who <span class="hl">performs</span> the future.
-          </h2>
+          <h2 class="headline">Meet Maya and Justin.</h2>
+          <p class="subhead">
+            Two teens. Different days. Same feeling: big ideas, and nobody
+            showing them what to do with them.
+          </p>
         </div>
-        <div class="mentor-card">
-          <button
-            type="button"
-            class="mentor-video"
-            data-video-src="yxo-miami.mp4"
-            aria-label="Play the video of the YXO Miami workshop"
-          >
-            <img
-              src="yxo-miami-poster.jpg"
-              alt=""
-              width="960"
-              height="540"
-              loading="lazy"
-            />
-            <span class="play-btn" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><path d="M6 4l15 8-15 8z" /></svg>
-            </span>
-            <span class="ted-badge"
-              ><strong>Miami</strong>A day at YXO</span
-            >
-          </button>
-          <div class="mentor-info">
-            <div>
-              <h3>Natasha Tsakos.</h3>
-              <p>
-                Award-winning director, performer, and producer pioneering the
-                intersection of arts, technology, innovation, and space
-                exploration.
-              </p>
-              <p>
-                Founder of SPACE WONDERS, the first theatrical company for
-                space. Her production <em>Paraboles</em> is the first
-                performance in microgravity.
-              </p>
-              <p>
-                Natasha has inspired students worldwide, including 300 young
-                women at Space Center Houston, about the future of space
-                experiences.
-              </p>
-            </div>
-            <div>
-              <div class="mentor-tags">
-                <div class="mentor-tag">Singularity University</div>
-                <div class="mentor-tag">Google/NASA winner</div>
-                <div class="mentor-tag">NASA certified</div>
-                <div class="mentor-tag">MIT program</div>
-              </div>
-              <div class="mentor-actions">
-                <a class="btn btn-primary" href="#register">Register →</a>
-                <a href="team.html" class="btn btn-secondary"
-                  >Meet the full team →</a
+        <div class="persona-grid">
+          <div class="persona">
+            <h3><span class="hl">Maya,</span> 15</h3>
+            <p>
+              She's smart. She's also a little bored. Everyone talks about AI
+              taking the jobs. Nobody shows her what she could build with it,
+              or how to trust her own ideas. She wants to make something real,
+              with her friend Jordan next to her.
+            </p>
+            <ul class="day-list" aria-label="Maya's day">
+              <li><b>4:00</b><span>Homework done.</span></li>
+              <li><b>4:01</b><span>Scrolling starts.</span></li>
+              <li>
+                <b>12:00</b
+                ><span>Still scrolling. Big ideas, nowhere to put them.</span>
+              </li>
+            </ul>
+          </div>
+          <div class="persona">
+            <h3><span class="hl">Justin,</span> 16</h3>
+            <p>
+              He's locked in. Good grades, busy schedule, already flipping
+              sneakers online. But nobody has ever coached him on building a
+              real business, or on what to do when it fails. He wants to bring
+              his friend Marcus.
+            </p>
+            <ul class="day-list" aria-label="Justin's day">
+              <li><b>7:00</b><span>Practice before school.</span></li>
+              <li><b>3:30</b><span>Checks his sneaker listings.</span></li>
+              <li>
+                <b>11:00</b
+                ><span
+                  >Watching founder videos. Wondering how they started.</span
                 >
-              </div>
-            </div>
+              </li>
+            </ul>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- FEATURED STORY -->
-    <section class="band bg-hot story-section" id="bens-story">
-      <span class="bigx mr" style="--size: 560px" aria-hidden="true"></span>
-      <div class="band-inner story-grid">
-        <div class="story-intro">
-          <div class="kicker">A parent's story</div>
-          <h2 class="headline story-headline">
-            It helped Ben <span class="hl">discover</span> a passion.
+    <!-- HOW IT WORKS -->
+    <section class="band bg-paper" id="how">
+      <div class="band-inner">
+        <div class="section-head">
+          <h2 class="headline">How the Saturday works.</h2>
+        </div>
+        <div class="skills-grid">
+          <div class="skill-card step-card">
+            <div class="step-num" aria-hidden="true">1</div>
+            <h3>Come with a friend.</h3>
+            <p>
+              Sign up in pairs and build as co-founders. Nobody walks in alone.
+            </p>
+          </div>
+          <div class="skill-card step-card">
+            <div class="step-num" aria-hidden="true">2</div>
+            <h3>Build your own idea.</h3>
+            <p>
+              Entrepreneurship and AI, hands on. Your idea, not one we hand
+              you.
+            </p>
+          </div>
+          <div class="skill-card step-card">
+            <div class="step-num" aria-hidden="true">3</div>
+            <h3>Go inside.</h3>
+            <p>
+              Mindsets, failure, fear setting, and the extraordinary life
+              meditation. Leave with your mindset cards and a certificate.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- YOUR OWN VOICE -->
+    <section class="band bg-hot" id="voice">
+      <span class="bigx br" style="--size: 560px" aria-hidden="true"></span>
+      <div class="band-inner">
+        <div class="section-head" style="margin-bottom: 36px">
+          <h2 class="headline">
+            Hear the sound of your <span class="hl">own voice.</span>
           </h2>
         </div>
-        <figure class="story-card">
-          <blockquote>
-            <p>YXO was genuinely transformative for our son, Ben.</p>
-            <p>
-              He walked into the program knowing a little about AI and walked
-              out completely inspired by it. Something just clicked. YXO didn’t
-              simply teach him how to use AI, it showed him what was possible
-              and gave him the confidence to start exploring, creating, and
-              learning on his own.
-            </p>
-            <p>
-              The change since then has been incredible. Ben is constantly
-              experimenting with AI, building things, trying new tools, and
-              coming to us excited about what he’s discovered. It has opened up
-              an entirely new world for him and sparked a level of curiosity and
-              excitement that, as parents, is amazing to watch.
-            </p>
-            <p>
-              There are plenty of programs that teach kids new skills. YXO did
-              something much more meaningful. It helped Ben discover a passion.
-            </p>
-          </blockquote>
-          <figcaption class="story-author">
-            <div class="story-avatar" aria-hidden="true">JG</div>
-            <div>
-              <div class="story-name">John Gleber</div>
-              <div class="story-meta">Ben’s dad · YXO NYC</div>
-            </div>
-          </figcaption>
-        </figure>
+        <div class="chips on-light">
+          <span class="chip">Creativity</span>
+          <span class="chip">Mindsets</span>
+          <span class="chip">Failure</span>
+          <span class="chip">Fear setting</span>
+          <span class="chip">The extraordinary life meditation</span>
+        </div>
+        <p class="subhead">
+          The only workshop that helps teens go inside. Made by Silicon Valley
+          founders and parents at the edge of technology and education.
+        </p>
+      </div>
+    </section>
+
+    <!-- IMAGINE IT, THEN CREATE IT -->
+    <section class="band bg-sun sun-flip" id="dare">
+      <span
+        class="bigx coral mr"
+        style="--size: 520px"
+        aria-hidden="true"
+      ></span>
+      <div class="band-inner">
+        <div class="section-head" style="margin-bottom: 0">
+          <h2 class="headline">
+            Imagine it. Then <span class="hl">create it.</span>
+          </h2>
+          <p class="subhead">
+            At YXO, we go deep on creativity. No idea is too big, too weird or
+            too early. You get to think so far outside the box that the box
+            disappears.
+          </p>
+          <p class="stamp">Permission granted.</p>
+        </div>
       </div>
     </section>
 
@@ -1984,62 +2192,158 @@
       </div>
     </section>
 
-    <!-- SKILLS -->
-    <section class="band bg-sun sun-flip">
+    <!-- MENTOR -->
+    <section class="band bg-sun" id="mentor">
+      <span
+        class="bigx coral br"
+        style="--size: 620px"
+        aria-hidden="true"
+      ></span>
       <div class="band-inner">
         <div class="section-head">
-          <div class="kicker">What they walk away with</div>
+          <div class="kicker">Meet your workshop mentor</div>
           <h2 class="headline">
-            Skills that last a <span class="hl">lifetime.</span>
+            Led by someone who <span class="hl">performs</span> the future.
           </h2>
-          <p class="subhead">
-            By the end of the day, your teen has tangible skills and a new
-            perspective on their potential.
-          </p>
         </div>
-        <div class="skills-grid">
-          <div class="skill-card">
-            <h3>Exponential thinking</h3>
-            <p>
-              Learning to think 10× bigger and to ride accelerating change
-              instead of fearing it.
-            </p>
+        <div class="mentor-card">
+          <button
+            type="button"
+            class="mentor-video"
+            data-video-src="yxo-miami.mp4"
+            aria-label="Play the video of the YXO Miami workshop"
+          >
+            <img
+              src="yxo-miami-poster.jpg"
+              alt=""
+              width="960"
+              height="540"
+              loading="lazy"
+            />
+            <span class="play-btn" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M6 4l15 8-15 8z" /></svg>
+            </span>
+            <span class="ted-badge"
+              ><strong>Miami</strong>A day at YXO</span
+            >
+          </button>
+          <div class="mentor-info">
+            <div>
+              <h3>Natasha Tsakos.</h3>
+              <p>
+                Award-winning director, performer, and producer pioneering the
+                intersection of arts, technology, innovation, and space
+                exploration.
+              </p>
+              <p>
+                Founder of SPACE WONDERS, the first theatrical company for
+                space. Her production <em>Paraboles</em> is the first
+                performance in microgravity.
+              </p>
+              <p>
+                Natasha has inspired students worldwide, including 300 young
+                women at Space Center Houston, about the future of space
+                experiences.
+              </p>
+            </div>
+            <div>
+              <div class="mentor-tags">
+                <div class="mentor-tag">Singularity University</div>
+                <div class="mentor-tag">Google/NASA winner</div>
+                <div class="mentor-tag">NASA certified</div>
+                <div class="mentor-tag">MIT program</div>
+              </div>
+              <div class="mentor-actions">
+                <a class="btn btn-primary" href="#register">Save my seat →</a>
+                <a href="team.html" class="btn btn-secondary"
+                  >Meet the full team →</a
+                >
+              </div>
+            </div>
           </div>
-          <div class="skill-card">
-            <h3>AI fluency</h3>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED STORY -->
+    <section class="band bg-hot story-section" id="bens-story">
+      <span class="bigx mr" style="--size: 560px" aria-hidden="true"></span>
+      <div class="band-inner story-grid">
+        <div class="story-intro">
+          <div class="kicker">A parent's story</div>
+          <h2 class="headline story-headline">
+            It helped Ben <span class="hl">discover</span> a passion.
+          </h2>
+        </div>
+        <figure class="story-card">
+          <blockquote>
+            <p>YXO was genuinely transformative for our son, Ben.</p>
             <p>
-              Practical skills to use AI tools for school projects, creative
-              work, and problem-solving.
+              He walked into the program knowing a little about AI and walked
+              out completely inspired by it. Something just clicked. YXO didn’t
+              simply teach him how to use AI, it showed him what was possible
+              and gave him the confidence to start exploring, creating, and
+              learning on his own.
             </p>
-          </div>
-          <div class="skill-card">
-            <h3>Entrepreneurial mindset</h3>
             <p>
-              The confidence to identify problems, create solutions, and
-              understand how businesses work.
+              The change since then has been incredible. Ben is constantly
+              experimenting with AI, building things, trying new tools, and
+              coming to us excited about what he’s discovered. It has opened up
+              an entirely new world for him and sparked a level of curiosity and
+              excitement that, as parents, is amazing to watch.
             </p>
-          </div>
-          <div class="skill-card">
-            <h3>Personal roadmap</h3>
             <p>
-              A clear sense of their strengths, interests, and a vision for
-              their extraordinary future.
+              There are plenty of programs that teach kids new skills. YXO did
+              something much more meaningful. It helped Ben discover a passion.
             </p>
+          </blockquote>
+          <figcaption class="story-author">
+            <div class="story-avatar" aria-hidden="true">JG</div>
+            <div>
+              <div class="story-name">John Gleber</div>
+              <div class="story-meta">Ben’s dad · YXO NYC</div>
+            </div>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- FOUNDER -->
+    <section class="band bg-paper" id="lily">
+      <div class="band-inner founder-grid">
+        <img
+          class="founder-photo"
+          src="team-lily-safrani.jpg"
+          alt="Lily Safrani"
+          width="400"
+          height="400"
+          loading="lazy"
+          style="object-position: 60% 50%"
+        />
+        <div>
+          <h2 class="headline">Meet Lily.</h2>
+          <blockquote class="founder-quote">
+            “I want to be part of the solution, not part of the alarm bells.”
+          </blockquote>
+          <div class="kicker">Superpowers</div>
+          <div class="mentor-tags">
+            <div class="mentor-tag">Door opener</div>
+            <div class="mentor-tag">Inner-voice guide</div>
+            <div class="mentor-tag">Calm in the storm</div>
+            <div class="mentor-tag">
+              Permission to think way outside the box
+            </div>
           </div>
-          <div class="skill-card">
-            <h3>Collaboration</h3>
-            <p>
-              Experience working in teams on real challenges using design
-              thinking.
-            </p>
+          <div class="kicker">Into</div>
+          <div class="mentor-tags">
+            <div class="mentor-tag">Travel</div>
+            <div class="mentor-tag">Shopping</div>
+            <div class="mentor-tag">Startups</div>
+            <div class="mentor-tag">Designing homes</div>
           </div>
-          <div class="skill-card">
-            <h3>Certificate of completion</h3>
-            <p>
-              Recognition of their achievement to add to college applications
-              and portfolios.
-            </p>
-          </div>
+          <a href="team.html" class="btn btn-secondary"
+            >Meet the full team →</a
+          >
         </div>
       </div>
     </section>
@@ -2049,13 +2353,13 @@
       <div class="band-inner">
         <div class="section-head">
           <div class="kicker">Register now</div>
-          <h2 class="headline">
-            Give your teen an <span class="hl">unforgettable</span> day.
-          </h2>
+          <h2 class="headline">Why wait till college?</h2>
           <p class="subhead">
-            An investment in skills, mindset, and confidence that pays off for
-            years to come. Spots are limited.
+            This stuff usually sits behind big conference tickets and speaker
+            fees. Kids rarely get access. They wait until college and beyond,
+            then get overwhelmed by the idea that they might lose jobs.
           </p>
+          <p class="subhead">We're saying: give kids the tools now.</p>
         </div>
         <div class="pricing-cards">
           <div class="pricing-card">
@@ -2068,9 +2372,9 @@
             </div>
             <div class="pricing-note">Registering more than one teen? Add them all on one form.</div>
             <ul class="pricing-features xlist">
-              <li>Full in-person workshop day</li>
-              <li>Small group, hands-on building</li>
-              <li>Certificate of completion</li>
+              <li>A full day, start to sundown</li>
+              <li>Build with a friend</li>
+              <li>Your mindset cards and a certificate</li>
             </ul>
             <!-- Goes to register-alpine.html, which sends parents to the
                  Alpine Stripe Payment Link ($300 USD per student, quantity
@@ -2078,9 +2382,13 @@
             <div class="btn-group">
               <div class="pricing-note">Sat, Dec 12, 2026 · Schedule and address by email</div>
               <a class="btn btn-primary btn-lg" href="register-alpine.html">
-                Register · $300 USD per student →
+                Save my seat →
               </a>
             </div>
+            <p class="pricing-next">
+              <strong>Coming next:</strong> memberships for teens who've
+              already come once, and coaching from teens who finished it.
+            </p>
           </div>
         </div>
       </div>
@@ -2136,8 +2444,12 @@
       ></span>
       <div class="band-inner">
         <div class="section-head" style="margin-bottom: 0">
-          <div class="kicker">Get involved</div>
-          <h2 class="headline">Bring YXO to your city.</h2>
+          <div class="kicker">What's next</div>
+          <h2 class="headline headline-long">
+            A pop-up in a
+            <span class="accent">new city every weekend,</span> run by teens
+            who already finished it.
+          </h2>
           <p class="subhead">
             Want a workshop in your city? Or just want to stay in the loop? We'd
             love to hear from you.
@@ -2155,6 +2467,33 @@
             >
               Join the waitlist →
             </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FINAL CALL -->
+    <section class="band bg-sun sun-flip">
+      <span
+        class="bigx coral br"
+        style="--size: 620px"
+        aria-hidden="true"
+      ></span>
+      <div class="band-inner">
+        <div class="section-head" style="margin-bottom: 0">
+          <!-- Each word has its own box so the highlight can wrap on a
+               phone. -->
+          <h2 class="headline">
+            How far will you dare? <span class="hl">Start</span>
+            <span class="hl">Saturday.</span>
+          </h2>
+          <p class="subhead">
+            One day. Your idea. Your friend. Your own voice.
+          </p>
+          <div class="cta-buttons">
+            <a class="btn btn-primary btn-lg" href="#register"
+              >Save my seat →</a
+            >
           </div>
         </div>
       </div>
