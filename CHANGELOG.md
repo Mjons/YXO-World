@@ -8,7 +8,8 @@ GitHub Pages publishes every file committed to this repository, this one include
 
 - The three paragraphs under "Natasha Tsakos." on the home page are replaced with her new bio. It names her work with TED, the United Nations, Google, the G20 Summit, Cirque du Soleil and the Super Bowl, describes SPACE WONDERS as the first theatrical studio for space, and says what she brings to YXO.
 - The short description of Natasha that search engines and AI tools read, in the home page's structured data and in `llms.txt`, uses the new wording.
-- Not changed: her longer profile on the team page, the video, and the four tags beside her bio.
+- On the team page, the paragraph under "Space & innovation" in her profile is replaced with two new paragraphs: one on SPACE WONDERS, one on what she brings to YXO. The rest of her team profile is unchanged.
+- Not changed: the video and the four tags beside her bio on the home page.
 
 ## 2026-12-08: New home page copy
 
